@@ -76,6 +76,12 @@ Você pode acessar a interface web do banco de dados H2 através da seguinte URL
 http://127.0.0.1:8081/h2-ui
 ```
 
+> Na tela de login, verifique se o campo JDBC URL está preenchido com:
+```
+jdbc:h2:mem:testdb
+```
+```
+
 > Certifique-se de que o contêiner está em execução para acessar essa rota.
 
 ## 🛠️ Requisitos
