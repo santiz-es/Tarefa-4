@@ -7,7 +7,7 @@ Este repositório contém uma aplicação de exemplo empacotada com Docker.
 1. **Clone este repositório** (caso ainda não tenha feito):
 
    ```bash
-   git clone https://github.com/SEU_USUARIO/2025-employee-docker.git
+   git clone https://github.com/victorvmalves/2025-employee-docker
    cd 2025-employee-docker
    ```
 
