@@ -1,3 +1,4 @@
+// LoadDatabase.java (adaptado)
 package com.example.demo;
 
 import org.slf4j.Logger;
@@ -8,15 +9,13 @@ import org.springframework.context.annotation.Configuration;
 
 @Configuration
 class LoadDatabase {
-
   private static final Logger log = LoggerFactory.getLogger(LoadDatabase.class);
 
   @Bean
-  CommandLineRunner initDatabase(EmployeeRepository repository) {
-
+  CommandLineRunner initDatabase(ProdutoRepository repository) {
     return args -> {
-      log.info("Preloading " + repository.save(new Employee("Fulano", "ti")));
-      log.info("Preloading " + repository.save(new Employee("Ciclano", "rh")));
+      log.info("Preloading " + repository.save(new Produto("Notebook", 4500.0)));
+      log.info("Preloading " + repository.save(new Produto("Mouse", 80.0)));
     };
   }
 }

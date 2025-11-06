@@ -1,0 +1,267 @@
+#paragrafo {
+  color: black;
+  background-image: url(fondo.avif);
+  font-weight: bold;
+  height: 100px;
+  padding: 10px;
+  width: 100%;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+#imgL {
+  position: relative;
+  float: left;
+  margin: 0 auto;
+  width: 90px; /* faltaba unidad */
+}
+
+#imgR {
+  float: right;
+}
+
+div.scroll-container {
+  background-color: #333;
+  overflow: auto;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+div.scroll-container img {
+  padding: 10px;
+}
+
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel-images {
+  display: flex;
+  width: 20%;
+  animation: scroll 100s linear infinite;
+}
+
+.carousel-images img {
+  width: 170%;
+  height: auto;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  33% {
+    transform: translateX(-100%);
+  }
+  66% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+#BN {
+  padding: 10px;
+  height: 70px;
+  
+}
+
+.divN {
+  display: flex;
+  padding: 0 10px;
+  gap: 20px;
+  align-items: stretch; 
+}
+
+.divN img {
+  width: 250px;
+  height: 100%;
+  object-fit: cover;
+}
+
+.divN > div {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.divN p {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  line-height: 1.2;
+ 
+  
+}
+
+#PM {
+  font-size: x-large;
+  font-weight: bold;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: grey; 
+  margin: 20px 0; 
+  width: 100%;
+}
+.divDias{
+    display: flex;
+    padding: 10px;
+    gap: 5px;
+}
+.divDias p {
+    font-weight: bold;
+    font-size: larger;
+}
+#imgBot{
+    background-image: url(fondonegro.png);
+    bottom: 0;
+  }
+  #imgBot2 {
+    background-image: url(fondonegro.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    
+    position: absolute; 
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto; 
+}
+.divEv{
+  display:flex;
+  gap: 5px;
+  padding: 5px;
+
+}
+.divEv img {
+  width: 400px;
+  height: 100%;
+   object-fit: cover;
+
+}
+#barraEv{
+  background-image: url(barra.png);
+}
+
+  
+
+    .galeria {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 20px;
+    }
+
+    #imagemPrincipal {
+      width: 500px;
+      height: auto;
+      border: 2px solid #444;
+      margin-bottom: 10px;
+    }
+
+    .miniaturas {
+      display: flex;
+      gap: 10px;
+    }
+
+    .miniaturas img {
+      width: 100px;
+      height: auto;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: border 0.2s ease;
+    }
+
+    .miniaturas img:hover {
+      border: 2px solid #555;
+    }
+  
+
+.divChorIf{
+  display: flex;
+  gap: 20px;
+}
+.divChorIf img{
+  width: 50px;
+}
+#imgfb{
+  width: 60px;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.noticia {
+  width: 100vw;
+  background: linear-gradient(to bottom, white, #999696);
+  padding: 30px;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+
+#menu {
+  background-color: #019C3E;
+  width: 200px;
+  padding: 10px;
+  color: white;
+  border-radius: 0 0 10px 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 8px rgba(88, 93, 87, 0.2);
+  position: relative;
+  z-index: 2;
+}
+
+
+#noticias {
+  cursor: pointer;
+  font-weight: bold;
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #252424;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#noticias:hover {
+  background-color: #1abc9c;
+}
+
+
+#not {
+  display: none;
+  margin-top: 10px;
+  background-color: #34495e;
+  border-radius: 5px;
+  padding: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+
+#not a {
+  display: block;
+  color: white;
+  padding: 6px;
+  border-radius: 3px;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+#not a:hover {
+  background-color: #1abc9c;
+  text-decoration: underline;
+}

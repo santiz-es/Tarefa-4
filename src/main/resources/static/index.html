@@ -1,0 +1,94 @@
+<import class="css"></import>
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IFNews</title>
+    <link rel="stylesheet" href="css1.css" />
+    <div id="paragrafo">
+      <a href="index.html"><img id="imgL" src="logomenu.png" alt=""/></a>
+      <a
+        id="imgR"
+        href="https://www.instagram.com/ifsul_livramento/"
+        target="_blank"
+        ><img src="instagram.png" alt="" width="30"
+      /></a>
+    </div>
+</head>
+<body>
+  <h1>CRUD Produtos</h1>
+
+
+  <h2>Todos os produtos</h2>
+  <button onclick="getProdutos()">Listar produtos</button>
+  <pre id="produtos"></pre>
+
+
+  <h2>Criar produto</h2>
+  Nome: <input type="text" id="nome"><br>
+  Preço: <input type="number" id="preco"><br>
+  <button onclick="createProduto()">Criar</button>
+
+
+  <h2>Atualizar produto</h2>
+  ID: <input type="number" id="updateId"><br>
+  Nome: <input type="text" id="updateNome"><br>
+  Preço: <input type="number" id="updatePreco"><br>
+  <button onclick="updateProduto()">Atualizar</button>
+
+ 
+  <h2>Eliminar produto</h2>
+  ID: <input type="number" id="deleteId"><br>
+  <button onclick="deleteProduto()">Eliminar</button>
+
+  <script>
+    const url = 'http://localhost:8080/produtos';
+
+ 
+    async function getProdutos() {
+      const res = await fetch(url);
+      const data = await res.json();
+      document.getElementById('produtos').innerText = JSON.stringify(data, null, 2);
+    }
+
+
+    async function createProduto() {
+      const nome = document.getElementById('nome').value;
+      const preco = parseFloat(document.getElementById('preco').value);
+      await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ nome, preco })
+      });
+      getProdutos();
+    }
+
+
+    async function updateProduto() {
+      const id = document.getElementById('updateId').value;
+      const nome = document.getElementById('updateNome').value;
+      const preco = parseFloat(document.getElementById('updatePreco').value);
+      await fetch(`${url}/${id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ nome, preco })
+      });
+      getProdutos();
+    }
+
+
+    async function deleteProduto() {
+      const id = document.getElementById('deleteId').value;
+      await fetch(`${url}/${id}`, { method: 'DELETE' });
+      getProdutos();
+    }
+  </script>
+  <div id="imgBot">
+    <a href="http://www.ifsul.edu.br/" target="_blank"><img src="ifsul.jpg" alt="" width="150"></a>
+    <a href="https://www.utu.edu.uy/" target="_blank"><img src="logoutu.png" alt="" width="150"></a>
+    <a href="https://utec.edu.uy/pt/" target="_blank"><img src="utec.png" alt="" width="150"></a>
+    </div>
+
+</body>
+</html>
